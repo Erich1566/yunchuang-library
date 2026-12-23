@@ -1,0 +1,18 @@
+{
+  "id": "zi60-17",
+  "page": 60,
+  "source": "kxzd-zi-p60-1920.jpg",
+  "box": [
+    631,
+    1167,
+    93,
+    80
+  ],
+  "rule": "manual",
+  "reason": "字头",
+  "char": "伋",
+  "confidence": "中",
+  "variant": "待核",
+  "pua": "U+E012",
+  "hit": false
+}

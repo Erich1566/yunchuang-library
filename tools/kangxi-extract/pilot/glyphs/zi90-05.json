@@ -1,0 +1,18 @@
+{
+  "id": "zi90-05",
+  "page": 90,
+  "source": "kxzd-zi-p90-1920.jpg",
+  "box": [
+    628,
+    1092,
+    86,
+    82
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E015",
+  "hit": false
+}

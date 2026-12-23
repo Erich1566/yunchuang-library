@@ -1,0 +1,18 @@
+{
+  "id": "zi41-19",
+  "page": 41,
+  "source": "kxzd-zi-p41-1920.jpg",
+  "box": [
+    533,
+    716,
+    85,
+    80
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E04B",
+  "hit": false
+}

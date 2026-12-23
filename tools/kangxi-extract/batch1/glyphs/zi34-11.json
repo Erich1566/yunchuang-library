@@ -1,0 +1,18 @@
+{
+  "id": "zi34-11",
+  "page": 34,
+  "source": "kxzd-zi-p34-1920.jpg",
+  "box": [
+    345,
+    1183,
+    81,
+    87
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E013",
+  "hit": false
+}

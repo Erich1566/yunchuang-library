@@ -1,0 +1,18 @@
+{
+  "id": "zi40-08",
+  "page": 40,
+  "source": "kxzd-zi-p40-1920.jpg",
+  "box": [
+    248,
+    716,
+    75,
+    84
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E03C",
+  "hit": false
+}

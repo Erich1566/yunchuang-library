@@ -1,0 +1,18 @@
+{
+  "id": "zi35-05",
+  "page": 35,
+  "source": "kxzd-zi-p35-1920.jpg",
+  "box": [
+    1499,
+    1238,
+    80,
+    81
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E016",
+  "hit": false
+}

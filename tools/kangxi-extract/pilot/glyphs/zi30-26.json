@@ -1,0 +1,18 @@
+{
+  "id": "zi30-26",
+  "page": 30,
+  "source": "kxzd-zi-p30-1920.jpg",
+  "box": [
+    670,
+    383,
+    48,
+    85
+  ],
+  "rule": "manual",
+  "reason": "字头",
+  "char": "亅",
+  "confidence": "中",
+  "variant": "待核",
+  "pua": "U+E00A",
+  "hit": false
+}

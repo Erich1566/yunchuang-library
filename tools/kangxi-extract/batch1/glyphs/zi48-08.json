@@ -1,0 +1,18 @@
+{
+  "id": "zi48-08",
+  "page": 48,
+  "source": "kxzd-zi-p48-1920.jpg",
+  "box": [
+    804,
+    984,
+    76,
+    80
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E057",
+  "hit": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": "zi38-07",
+  "page": 38,
+  "source": "kxzd-zi-p38-1920.jpg",
+  "box": [
+    1401,
+    1329,
+    89,
+    92
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E029",
+  "hit": false
+}

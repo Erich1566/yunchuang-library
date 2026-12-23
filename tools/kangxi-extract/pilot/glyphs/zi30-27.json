@@ -1,0 +1,18 @@
+{
+  "id": "zi30-27",
+  "page": 30,
+  "source": "kxzd-zi-p30-1920.jpg",
+  "box": [
+    660,
+    1158,
+    62,
+    85
+  ],
+  "rule": "manual",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E00B",
+  "hit": false
+}

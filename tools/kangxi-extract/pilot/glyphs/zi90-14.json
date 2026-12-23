@@ -1,0 +1,18 @@
+{
+  "id": "zi90-14",
+  "page": 90,
+  "source": "kxzd-zi-p90-1920.jpg",
+  "box": [
+    1097,
+    467,
+    98,
+    87
+  ],
+  "rule": "manual",
+  "reason": "字头",
+  "char": "倦",
+  "confidence": "中",
+  "variant": "待核",
+  "pua": "U+E019",
+  "hit": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": "zi31-14",
+  "page": 31,
+  "source": "kxzd-zi-p31-1920.jpg",
+  "box": [
+    740,
+    1064,
+    85,
+    87
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E005",
+  "hit": false
+}

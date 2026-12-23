@@ -1,0 +1,18 @@
+{
+  "id": "zi49-07",
+  "page": 49,
+  "source": "kxzd-zi-p49-1920.jpg",
+  "box": [
+    625,
+    531,
+    84,
+    91
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E05C",
+  "hit": false
+}

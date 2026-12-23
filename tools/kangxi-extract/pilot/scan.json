@@ -1,0 +1,774 @@
+{
+  "pages": [
+    {
+      "source": "kxzd-zi-p30-1920.jpg",
+      "url": null,
+      "page": 30,
+      "bytes": 1109778,
+      "downloaded": 0,
+      "sha256": "95a240549fcd0af53862407a6320abd990938e97f8deb03b41bbfa0d521fa425"
+    },
+    {
+      "source": "kxzd-zi-p60-1920.jpg",
+      "url": null,
+      "page": 60,
+      "bytes": 1249006,
+      "downloaded": 0,
+      "sha256": "79c0cc481dd4f399c1a9d92e7565f99e59b5a5e68b15c229706eb4381256b539"
+    },
+    {
+      "source": "kxzd-zi-p90-1920.jpg",
+      "url": null,
+      "page": 90,
+      "bytes": 1160909,
+      "downloaded": 0,
+      "sha256": "b0ffa464dee21015994d233fb33bde8097ae78ce977a53cc137a0f0cb1ba550d"
+    }
+  ],
+  "rows": [
+    {
+      "id": "zi30-01",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1690,
+        1003,
+        86,
+        80
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi30-02",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1598,
+        634,
+        80,
+        76
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi30-03",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1443,
+        995,
+        95,
+        98
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi30-04",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1405,
+        910,
+        83,
+        82
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi30-05",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1404,
+        1234,
+        86,
+        84
+      ],
+      "rule": "circle"
+    },
+    {
+      "id": "zi30-06",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1404,
+        1327,
+        91,
+        82
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi30-07",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1400,
+        448,
+        86,
+        85
+      ],
+      "rule": "circle"
+    },
+    {
+      "id": "zi30-08",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1400,
+        818,
+        87,
+        84
+      ],
+      "rule": "circle"
+    },
+    {
+      "id": "zi30-09",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1397,
+        540,
+        89,
+        84
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi30-10",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1310,
+        1281,
+        85,
+        84
+      ],
+      "rule": "circle"
+    },
+    {
+      "id": "zi30-11",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1308,
+        1188,
+        86,
+        84
+      ],
+      "rule": "circle"
+    },
+    {
+      "id": "zi30-12",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1307,
+        955,
+        84,
+        80
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi30-13",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1306,
+        864,
+        86,
+        83
+      ],
+      "rule": "circle"
+    },
+    {
+      "id": "zi30-14",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1304,
+        773,
+        86,
+        82
+      ],
+      "rule": "circle"
+    },
+    {
+      "id": "zi30-15",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1303,
+        492,
+        84,
+        83
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi30-16",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1204,
+        396,
+        97,
+        90
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi30-17",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        750,
+        667,
+        78,
+        82
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi30-18",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        210,
+        543,
+        92,
+        110
+      ],
+      "rule": "size"
+    },
+    {
+      "id": "zi30-19",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        177,
+        750,
+        66,
+        78
+      ],
+      "rule": "size"
+    },
+    {
+      "id": "zi30-20",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        168,
+        659,
+        82,
+        77
+      ],
+      "rule": "circle"
+    },
+    {
+      "id": "zi30-21",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        85,
+        563,
+        68,
+        82
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi30-22",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        79,
+        1015,
+        71,
+        77
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi30-23",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        73,
+        474,
+        82,
+        87
+      ],
+      "rule": "circle"
+    },
+    {
+      "id": "zi30-24",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        73,
+        926,
+        83,
+        77
+      ],
+      "rule": "circle"
+    },
+    {
+      "id": "zi30-25",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        1314,
+        1375,
+        82,
+        89
+      ],
+      "rule": "manual"
+    },
+    {
+      "id": "zi30-26",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        670,
+        383,
+        48,
+        85
+      ],
+      "rule": "manual"
+    },
+    {
+      "id": "zi30-27",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        660,
+        1158,
+        62,
+        85
+      ],
+      "rule": "manual"
+    },
+    {
+      "id": "zi30-28",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        170,
+        746,
+        78,
+        85
+      ],
+      "rule": "manual"
+    },
+    {
+      "id": "zi30-29",
+      "page": 30,
+      "source": "kxzd-zi-p30-1920.jpg",
+      "box": [
+        274,
+        1192,
+        72,
+        87
+      ],
+      "rule": "manual"
+    },
+    {
+      "id": "zi60-01",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1749,
+        448,
+        92,
+        92
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi60-02",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1600,
+        1017,
+        96,
+        92
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi60-03",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1598,
+        543,
+        98,
+        92
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi60-04",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1398,
+        966,
+        100,
+        101
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi60-05",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1359,
+        549,
+        95,
+        88
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi60-06",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1356,
+        360,
+        95,
+        91
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi60-07",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1354,
+        642,
+        99,
+        103
+      ],
+      "rule": "size"
+    },
+    {
+      "id": "zi60-08",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1255,
+        1085,
+        96,
+        78
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi60-09",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1064,
+        1355,
+        96,
+        93
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi60-10",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1063,
+        1001,
+        99,
+        112
+      ],
+      "rule": "size"
+    },
+    {
+      "id": "zi60-11",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        530,
+        1118,
+        95,
+        89
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi60-12",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        444,
+        352,
+        93,
+        82
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi60-13",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        437,
+        733,
+        101,
+        105
+      ],
+      "rule": "size"
+    },
+    {
+      "id": "zi60-14",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        386,
+        727,
+        96,
+        98
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi60-15",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        242,
+        388,
+        97,
+        96
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi60-16",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        1749,
+        596,
+        92,
+        90
+      ],
+      "rule": "manual"
+    },
+    {
+      "id": "zi60-17",
+      "page": 60,
+      "source": "kxzd-zi-p60-1920.jpg",
+      "box": [
+        631,
+        1167,
+        93,
+        80
+      ],
+      "rule": "manual"
+    },
+    {
+      "id": "zi90-01",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        1486,
+        422,
+        95,
+        85
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi90-02",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        1389,
+        471,
+        92,
+        89
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi90-03",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        722,
+        908,
+        110,
+        89
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi90-04",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        673,
+        584,
+        96,
+        101
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi90-05",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        628,
+        1092,
+        86,
+        82
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi90-06",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        534,
+        367,
+        89,
+        83
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi90-07",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        530,
+        449,
+        99,
+        75
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi90-08",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        487,
+        1199,
+        84,
+        119
+      ],
+      "rule": "size"
+    },
+    {
+      "id": "zi90-09",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        390,
+        1089,
+        88,
+        96
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi90-10",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        384,
+        552,
+        91,
+        91
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi90-11",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        189,
+        1273,
+        95,
+        89
+      ],
+      "rule": "layout"
+    },
+    {
+      "id": "zi90-12",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        52,
+        1008,
+        88,
+        79
+      ],
+      "rule": "pass"
+    },
+    {
+      "id": "zi90-13",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        1674,
+        1372,
+        95,
+        87
+      ],
+      "rule": "manual"
+    },
+    {
+      "id": "zi90-14",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        1097,
+        467,
+        98,
+        87
+      ],
+      "rule": "manual"
+    },
+    {
+      "id": "zi90-15",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        1293,
+        1066,
+        97,
+        82
+      ],
+      "rule": "manual"
+    },
+    {
+      "id": "zi90-16",
+      "page": 90,
+      "source": "kxzd-zi-p90-1920.jpg",
+      "box": [
+        243,
+        371,
+        92,
+        87
+      ],
+      "rule": "manual"
+    }
+  ]
+}

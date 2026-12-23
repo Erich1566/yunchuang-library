@@ -1,0 +1,18 @@
+{
+  "id": "zi30-06",
+  "page": 30,
+  "source": "kxzd-zi-p30-1920.jpg",
+  "box": [
+    1404,
+    1327,
+    91,
+    82
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E003",
+  "hit": false
+}

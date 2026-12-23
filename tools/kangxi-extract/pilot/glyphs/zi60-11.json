@@ -1,0 +1,18 @@
+{
+  "id": "zi60-11",
+  "page": 60,
+  "source": "kxzd-zi-p60-1920.jpg",
+  "box": [
+    530,
+    1118,
+    95,
+    89
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E00F",
+  "hit": false
+}

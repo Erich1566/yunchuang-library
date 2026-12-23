@@ -1,0 +1,18 @@
+{
+  "id": "zi32-06",
+  "page": 32,
+  "source": "kxzd-zi-p32-1920.jpg",
+  "box": [
+    164,
+    407,
+    83,
+    64
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "unknown",
+  "confidence": "低",
+  "variant": "疑似异体或旧字形",
+  "pua": "U+E00C",
+  "hit": false
+}

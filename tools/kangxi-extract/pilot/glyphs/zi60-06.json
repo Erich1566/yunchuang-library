@@ -1,0 +1,18 @@
+{
+  "id": "zi60-06",
+  "page": 60,
+  "source": "kxzd-zi-p60-1920.jpg",
+  "box": [
+    1356,
+    360,
+    95,
+    91
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "伊",
+  "confidence": "中",
+  "variant": "待核",
+  "pua": "U+E00E",
+  "hit": false
+}

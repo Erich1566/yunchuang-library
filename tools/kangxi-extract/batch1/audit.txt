@@ -1,0 +1,9 @@
+Font audit PASS
+  blank  pass  0/103 flagged
+  degenerate  pass  0/103 flagged
+  overflow  pass  0/103 flagged
+  gray  pass  0/103 flagged
+     mean ink=0.16647697855987054  CV=0.20116973549148587
+  render  pass  0/64 flagged
+
+exit=0

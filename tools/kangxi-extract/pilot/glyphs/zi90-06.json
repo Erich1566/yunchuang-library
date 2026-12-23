@@ -1,0 +1,18 @@
+{
+  "id": "zi90-06",
+  "page": 90,
+  "source": "kxzd-zi-p90-1920.jpg",
+  "box": [
+    534,
+    367,
+    89,
+    83
+  ],
+  "rule": "pass",
+  "reason": "字头",
+  "char": "倨",
+  "confidence": "中",
+  "variant": "待核",
+  "pua": "U+E016",
+  "hit": false
+}
